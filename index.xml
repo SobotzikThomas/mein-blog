@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>Thomas Sobotzik</title>
+      <link>https://sobotzikthomas.github.io/mein-blog</link>
+      <description>Letzte 10 Seiten on Thomas Sobotzik</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>Projekte</title>
+    <link>https://sobotzikthomas.github.io/mein-blog/projekte/</link>
+    <guid>https://sobotzikthomas.github.io/mein-blog/projekte/</guid>
+    <description><![CDATA[ Ideen und Projekte für mein Labor. ]]></description>
+    <pubDate>Mon, 14 Dec 2026 21:09:22 GMT</pubDate>
+  </item><item>
+    <title>Blog</title>
+    <link>https://sobotzikthomas.github.io/mein-blog/blog/</link>
+    <guid>https://sobotzikthomas.github.io/mein-blog/blog/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Sun, 13 Dec 2026 11:25:17 GMT</pubDate>
+  </item><item>
+    <title>Fundstücke</title>
+    <link>https://sobotzikthomas.github.io/mein-blog/fundstuecke/</link>
+    <guid>https://sobotzikthomas.github.io/mein-blog/fundstuecke/</guid>
+    <description><![CDATA[ Projekte, Tools und Ideen anderer, die ich interessant finde. ]]></description>
+    <pubDate>Sun, 13 Dec 2026 11:25:17 GMT</pubDate>
+  </item><item>
+    <title>Today I Learned</title>
+    <link>https://sobotzikthomas.github.io/mein-blog/til/</link>
+    <guid>https://sobotzikthomas.github.io/mein-blog/til/</guid>
+    <description><![CDATA[ Kurze Notizen zu Dingen, die ich gelernt habe. Nach Thema sortiert über Tags. ]]></description>
+    <pubDate>Sun, 13 Dec 2026 11:25:17 GMT</pubDate>
+  </item><item>
+    <title>Wie diese Seite entstanden ist</title>
+    <link>https://sobotzikthomas.github.io/mein-blog/blog/2026-12-13-wie-diese-seite-entstanden-ist</link>
+    <guid>https://sobotzikthomas.github.io/mein-blog/blog/2026-12-13-wie-diese-seite-entstanden-ist</guid>
+    <description><![CDATA[ Aufbau dieser Seite mit Obsidian, Quartz und GitHub Pages und die Absicherung des Deployments. ]]></description>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>Quartz</title>
+    <link>https://sobotzikthomas.github.io/mein-blog/fundstuecke/quartz</link>
+    <guid>https://sobotzikthomas.github.io/mein-blog/fundstuecke/quartz</guid>
+    <description><![CDATA[ Static-Site-Generator für Obsidian-Vaults. ]]></description>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>github</title>
+    <link>https://sobotzikthomas.github.io/mein-blog/tags/github</link>
+    <guid>https://sobotzikthomas.github.io/mein-blog/tags/github</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Sat, 26 Dec 2026 17:36:10 GMT</pubDate>
+  </item><item>
+    <title>meta</title>
+    <link>https://sobotzikthomas.github.io/mein-blog/tags/meta</link>
+    <guid>https://sobotzikthomas.github.io/mein-blog/tags/meta</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Sat, 26 Dec 2026 17:36:10 GMT</pubDate>
+  </item><item>
+    <title>obsidian</title>
+    <link>https://sobotzikthomas.github.io/mein-blog/tags/obsidian</link>
+    <guid>https://sobotzikthomas.github.io/mein-blog/tags/obsidian</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Sat, 26 Dec 2026 17:36:10 GMT</pubDate>
+  </item><item>
+    <title>quartz</title>
+    <link>https://sobotzikthomas.github.io/mein-blog/tags/quartz</link>
+    <guid>https://sobotzikthomas.github.io/mein-blog/tags/quartz</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Sat, 26 Dec 2026 17:36:10 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
